@@ -12,6 +12,7 @@ Different Unity versions use different mono.dll filenames. Older Unity games use
 - \<root>\\\<GAME>_Data\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll
 - \<root>\Mono\EmbedRuntime\mono.dll
 - \<root>\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll
+
 Copy dnSpy's patched `mono.dll` / `mono-2.0-bdwgc.dll` file to the game, overwriting its file.
 Now go to `Debug` -> `Start Debugging` and select `Unity` debug engine. If the game crashes you probably used the wrong version or you used a 32-bit file when the game is 64-bit or vice versa.
 You can also choose `Unity (Connect)` if the game has already started. dnSpy's `mono.dll` will look for an environment variable called `DNSPY_UNITY_DBG` (Unity with .NET 2.0-3.5 assemblies) or `DNSPY_UNITY_DBG2` (Unity with .NET 4.x assemblies)
